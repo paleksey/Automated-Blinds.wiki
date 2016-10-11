@@ -1,1 +1,1 @@
-Welcome to the Automatic-Blinds wiki!
+Welcome to the Automated-Blinds wiki!
