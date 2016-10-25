@@ -19,7 +19,7 @@ This will be a microcontroller unit (MCU) based 2-layer PCB project. The MCU wil
 
 **Requirements:**  
 Processor
-●	A microcontroller will be used to control how the system behaves based on data acquired from the various sensors.
++	A microcontroller will be used to control how the system behaves based on data acquired from the various sensors.
 Inputs
 ●	Light sensor to read data on outdoor daylight conditions
 ●	IR sensor to read data from remote to control device remotely (possibly bluetooth module)
