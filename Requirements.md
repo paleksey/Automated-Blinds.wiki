@@ -9,9 +9,8 @@ Automated Blinds Requirements
 
 **Summary**
 
-_Background:_
-
-	Window blinds serve an important role in our homes; protecting our privacy, blocking intense UV light and heat from the sun, or even serving as a decoration. But although blinds are useful, they may also be a hassle at times, especially when someone is in a hurry somewhere and forgets to adjust them. It is for that reason we ask ourselves, why don’t we eliminate the hassle all together through the implementation of automated blinds?
+_Background:_  
+Window blinds serve an important role in our homes; protecting our privacy, blocking intense UV light and heat from the sun, or even serving as a decoration. But although blinds are useful, they may also be a hassle at times, especially when someone is in a hurry somewhere and forgets to adjust them. It is for that reason we ask ourselves, why don’t we eliminate the hassle all together through the implementation of automated blinds?
 
 
 Needs Identification:
