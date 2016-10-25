@@ -3,9 +3,9 @@ ECE 411 Practicum Project Proposal
 Project Name: Automated Blinds
 
 Project Group 13: 
-Svyatoslav Zhuchenya
-Aleksey Prozapas
-Roman Kuleshov
+Svyatoslav Zhuchenya,
+Aleksey Prozapas,
+Roman Kuleshov,
 Maksim Pakhnyuk
 
 Proposal Statement: 
