@@ -29,34 +29,34 @@ _Inputs_
 + (Possibly) pressure sensor to detect if there are any obstacles in the way  
 
 _Outputs_
-+Servo or stepper motor to open/close blinds
-+Indicator LEDs
++ Servo or stepper motor to open/close blinds
++ Indicator LEDs
 
 **Preliminary Schedule: **
 _Week 3:_ 
-●	Project Proposal
-●	Determine “first pass” basic functions of device
-●	Pick IC that will meet our requirements
-●	Order IC Development kit/prototyping parts
++ Project Proposal
++ Determine “first pass” basic functions of device
++ Pick IC that will meet our requirements
++ Order IC Development kit/prototyping parts
 
 _Week 4:_ 
-●	Start prototyping
-●	Write software for MCU
-●	Get basic prototype to work
-●	Add features if enough time
++ Start prototyping
++ Write software for MCU
++ Get basic prototype to work
++ Add features if enough time
 
 _Week 5:_ 
-●	Start designing final PCB
-●	Continue to verify prototype
-●	Build demo window/and blinds
-●	Prototype PCB (In capstone lab) 
++ Start designing final PCB
++ Continue to verify prototype
++ Build demo window/and blinds
++ Prototype PCB (In capstone lab) 
 
 _Week 6_
-●	Order PCBs 
-●	Assemble PCB
-●	Start testing PCBs 
-●	Correct any mistakes
++ Order PCBs 
++ Assemble PCB
++ Start testing PCBs 
++ Correct any mistakes
 
 _Week 8_
-●	Prepare all documentation 
-●	Prepare demo
++ Prepare all documentation 
++ Prepare demo
