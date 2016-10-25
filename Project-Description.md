@@ -8,9 +8,7 @@ Aleksey Prozapas,
 Roman Kuleshov,
 Maksim Pakhnyuk
 
-**Proposal Statement:**  
-
-This is a project proposal for the Practicum Project for the Fall 2016 ECE 411 course. Our final decision for a project is creating a printed circuit board that will automate a set of blinds based on daylight conditions and a remote control. The project would fit on a 2 layer board and would meet all of the project requirements. 
+**Proposal Statement:**This is a project proposal for the Practicum Project for the Fall 2016 ECE 411 course. Our final decision for a project is creating a printed circuit board that will automate a set of blinds based on daylight conditions and a remote control. The project would fit on a 2 layer board and would meet all of the project requirements. 
 
 **Project Objective:** 
 To obtain experience in designing, prototyping and building a microcontroller based printed circuit board device and to complete a full product design cycle. The final result of the project will be an automated blinds controller system on a PCB. A demo unit will be constructed that will demonstrate the device's features and functionality. 
