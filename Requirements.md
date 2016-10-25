@@ -36,36 +36,37 @@ _Performance:_
 
 - The automated blinds should be able to fully close/open in under 10 seconds
 
+_Economic:_
 
-Economic
-Neglecting the price of the blinds themselves, the system should not exceed a cost value of $100.00
+- Neglecting the price of the blinds themselves, the system should not exceed a cost value of $100.00
 
+_Energy:_
 
-Energy:
-The automated blinds must draw its power from a standard 120V wall socket
+- The automated blinds must draw its power from a standard 120V wall socket
 
+_Maintainability:_
 
-Maintainability:
-No maintenance or service required, all part will be enclosed in a single package.
-Manufacturability:
-All components within the product must be widely available and active.
-The PCB must be small enough to fit within a standard window blinds headrail
-The design must be implemented on a two-layer PCB
+- No maintenance or service required, all part will be enclosed in a single package.
 
+_Manufacturability:_
 
-Operational (Physical Environment):
-Small enough to fit inside blind cover and compatible with any size blinds.
-Easy to install the system onto the blinds.
+- All components within the product must be widely available and active.
+- The PCB must be small enough to fit within a standard window blinds headrail
+- The design must be implemented on a two-layer PCB
 
+_Operational (Physical Environment):_
 
-Reliability & Availability:
-System should function for a minimum of 3 years.
-Should be reliable since package is enclosed and comes as single component.
+- Small enough to fit inside blind cover and compatible with any size blinds.
+- Easy to install the system onto the blinds.
 
+_Reliability & Availability:_
 
-Usability:
-Automated blinds should be very intuitive and should be operable without reference to any documentation.
+- System should function for a minimum of 3 years.
+- Should be reliable since package is enclosed and comes as single component.
 
+_Usability:_
 
-Documentation:
-Product will require no more than two documents total. One document for installation, and the second document will be the user manual. 
+- Automated blinds should be very intuitive and should be operable without reference to any documentation.
+
+_Documentation:_
+- Product will require no more than two documents total. One document for installation, and the second document will be the user manual. 
