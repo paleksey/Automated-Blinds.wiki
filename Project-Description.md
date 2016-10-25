@@ -32,7 +32,7 @@ _Outputs_
 + Servo or stepper motor to open/close blinds
 + Indicator LEDs
 
-**Preliminary Schedule: **
+**Preliminary Schedule:**  
 _Week 3:_ 
 + Project Proposal
 + Determine “first pass” basic functions of device
