@@ -19,16 +19,16 @@ This will be a microcontroller unit (MCU) based 2-layer PCB project. The MCU wil
 
 **Requirements:**  
 _Processor_
-+ A microcontroller will be used to control how the system behaves based on data acquired from the various sensors.
++ A microcontroller will be used to control how the system behaves based on data acquired from the various sensors.  
 _Inputs_
 + Light sensor to read data on outdoor daylight conditions
 + IR sensor to read data from remote to control device remotely (possibly bluetooth module)
-●	Buttons on PCB for local manual control 
-●	Power switch
-●	(Possibly) pressure sensor to detect if there are any obstacles in the way
++ Buttons on PCB for local manual control 
++ Power switch
++ (Possibly) pressure sensor to detect if there are any obstacles in the way  
 _Outputs_
-●	Servo or stepper motor to open/close blinds
-●	Indicator LEDs
++Servo or stepper motor to open/close blinds
++Indicator LEDs
 
 **Preliminary Schedule: **
 _Week 3:_ 
