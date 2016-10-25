@@ -9,27 +9,32 @@ Automated Blinds Requirements
 
 **Summary**
 
-_Background:_  
+_Background:_
+
 Window blinds serve an important role in our homes; protecting our privacy, blocking intense UV light and heat from the sun, or even serving as a decoration. But although blinds are useful, they may also be a hassle at times, especially when someone is in a hurry somewhere and forgets to adjust them. It is for that reason we ask ourselves, why don’t we eliminate the hassle all together through the implementation of automated blinds?
 
 
-Needs Identification:
- 	People often forget to close their blinds when the night sets, or simply are not able to when they are away from home, thus leaving their living space vulnerable to the public. Therefore, creating automated blinds would solve this common issue since the blinds would automatically close when it gets dark.
+_Needs Identification:_
+
+People often forget to close their blinds when the night sets, or simply are not able to when they are away from home, thus leaving their living space vulnerable to the public. Therefore, creating automated blinds would solve this common issue since the blinds would automatically close when it gets dark.
 
 
-Objectives:
-	Objective of this project is to design and prototype automated blinds that react to the outside brightness and open and close the blinds accordingly. 
+_Objectives:_
+
+Objective of this project is to design and prototype automated blinds that react to the outside brightness and open and close the blinds accordingly. 
 
 
-**Requirements**	
-Functionality:
-The blinds should read light intensity and adjust accordingly.
-The blind should also incorporate electronic, manually override.
+**Requirements**
+
+_Functionality:_
+
+- The blinds should read light intensity and adjust accordingly.
+- The blind should also incorporate electronic, manually override.
 Should function every season of the year.
 
+_Performance:_
 
-Performance:
-The automated blinds should be able to fully close/open in under 10 seconds
+- The automated blinds should be able to fully close/open in under 10 seconds
 
 
 Economic
