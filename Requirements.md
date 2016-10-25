@@ -1,13 +1,16 @@
 Automated Blinds (Group 13)
+
 Date: October 24th, 2016
+
 Version Number: 1.0
+
 Authors: Roman Kuleshov, Maksim Pakhnyuk, Aleksey Prozapas, Svyatoslav Zhuchenya
 
 
-Automated Blinds Requirements
+# Automated Blinds Requirements
 
 
-**Summary**
+## Summary
 
 _Background:_
 
@@ -24,7 +27,7 @@ _Objectives:_
 Objective of this project is to design and prototype automated blinds that react to the outside brightness and open and close the blinds accordingly. 
 
 
-**Requirements**
+## Requirements
 
 _Functionality:_
 
