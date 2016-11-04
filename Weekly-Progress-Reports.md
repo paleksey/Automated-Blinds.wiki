@@ -1,4 +1,4 @@
-### Week 3 (Week of Oct. 9, 2016)
+### Week 3 (Oct. 9, 2016)
 
 * [[Roman Kuleshov|Week 3: Roman Kuleshov]]
 
@@ -8,7 +8,7 @@
 
 * [[Slava Z.|Week 3: Slava Z.]]
 
-### Week 4 (Week of Oct. 16, 2016)
+### Week 4 (Oct. 16, 2016)
 
 * [[Roman Kuleshov|Week 4: Roman Kuleshov]]
 
@@ -18,7 +18,7 @@
 
 * [[Slava Z.|Week 4: Slava Z.]]
 
-### Week 5 (Week of Oct. 23, 2016)
+### Week 5 (Oct. 23, 2016)
 
 * [[Roman Kuleshov|Week 5: Roman Kuleshov]]
 
@@ -28,7 +28,7 @@
 
 * [[Slava Z.|Week 5: Slava Z.]]
 
-### Week 6 (Week of Oct. 30, 2016)
+### Week 6 (Oct. 30, 2016)
 
 * [[Roman Kuleshov|Week 6: Roman Kuleshov]]
 
