@@ -4,5 +4,5 @@
 * Researched different motors and servos that would best work for our application.
 
 **Next week:** Order prototyping parts:
-                   * Servo
-                   * Pulleys and Belt
+* Servo
+* Pulleys and Belt
