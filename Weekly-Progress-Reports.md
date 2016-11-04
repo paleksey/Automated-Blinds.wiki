@@ -1,3 +1,13 @@
+### Week 3
+
+* [[Roman Kuleshov|Week 3: Roman Kuleshov]]
+
+* [[Maksim Pakhnyuk|Week 3: Maksim Pakhnyuk]]
+
+* [[Aleskey Prozapas|Week 3: Aleskey Prozapas]]
+
+* [[Slava Z.|Week 3: Slava Z.]]
+
 ### Week 4
 
 * [[Roman Kuleshov|Week 4: Roman Kuleshov]]
