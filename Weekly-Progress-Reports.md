@@ -1,4 +1,4 @@
-### Week 2 (Oct. 9, 2016)
+### Week 2 (Oct. 2, 2016)
 
 * [[Roman Kuleshov|Week 2: Roman Kuleshov]]
 
