@@ -4,6 +4,7 @@
 - Created enclosures sketches with Aleskey
 - Created 3D module of enclosure in sketchup
 - Created cardboard prototype of enclosure
+- Ordered window shades off amazon
 
 ## Next Week
 
