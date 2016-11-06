@@ -5,6 +5,8 @@
 - Created 3D module of enclosure in sketchup
 - Created cardboard prototype of enclosure
 - Ordered window shades off amazon
+- Discussed possible project requirement
+- Reviewed the project requirements document
 
 ## Next Week
 
