@@ -10,3 +10,4 @@
 - Set up collaboration website
 - Instal Eagle, Altium Circuit Maker, and Atmel Studio on my computer
 - Finish final draft of project proposal
+- Submit project proposal to Andrew/Mark
