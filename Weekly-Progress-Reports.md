@@ -48,7 +48,7 @@
 
 * [[Slava Z.|Week 6: Slava Z.]]
 
-### Week 7 (Nov. 5, 2016)
+### Week 7 (Nov. 6, 2016)
 
 * [[Roman Kuleshov|Week 7: Roman Kuleshov]]
 
