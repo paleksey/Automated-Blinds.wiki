@@ -7,6 +7,7 @@
 - Ordered window shades off amazon
 - Discussed possible project requirements
 - Reviewed the project requirements document
+- Watched circuit maker tutorial videos
 
 ## Next Week
 
