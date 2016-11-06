@@ -8,6 +8,7 @@
 - Discussed possible project requirements
 - Reviewed the project requirements document
 - Watched circuit maker tutorial videos
+- Check out the window shade and the mechanism it uses
 
 ## Next Week
 
