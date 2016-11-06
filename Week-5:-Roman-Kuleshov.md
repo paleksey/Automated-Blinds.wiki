@@ -1,7 +1,7 @@
 ## Last week
 
 - Picked components with Slava for power regulator circuitry on the schematic
-- Created enclosures sketches with Aleskey
+- Created enclosure sketches with Aleskey
 - Created 3D module of enclosure in sketchup
 - Created cardboard prototype of enclosure
 - Ordered window shades off amazon
