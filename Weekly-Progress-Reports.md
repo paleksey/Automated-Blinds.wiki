@@ -1,3 +1,13 @@
+### Week 2 (Oct. 9, 2016)
+
+* [[Roman Kuleshov|Week 2: Roman Kuleshov]]
+
+* [[Maksim Pakhnyuk|Week 2: Maksim Pakhnyuk]]
+
+* [[Aleskey Prozapas|Week 2: Aleskey Prozapas]]
+
+* [[Slava Z.|Week 2: Slava Z.]]
+
 ### Week 3 (Oct. 9, 2016)
 
 * [[Roman Kuleshov|Week 3: Roman Kuleshov]]
