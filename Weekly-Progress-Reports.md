@@ -38,6 +38,16 @@
 
 * [[Slava Z.|Week 5: Slava Z.]]
 
+### Week 6 (Oct. 30, 2016)
+
+* [[Roman Kuleshov|Week 6: Roman Kuleshov]]
+
+* [[Maksim Pakhnyuk|Week 6: Maksim Pakhnyuk]]
+
+* [[Aleskey Prozapas|Week 6: Aleskey Prozapas]]
+
+* [[Slava Z.|Week 6: Slava Z.]]
+
 ### Week 7 (Nov. 5, 2016)
 
 * [[Roman Kuleshov|Week 7: Roman Kuleshov]]
