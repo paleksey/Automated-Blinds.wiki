@@ -1,4 +1,4 @@
-# This Week (Completed)
+# Last Week (Completed)
 * Selected group to work with on project
 * Began had initial meeting to discus plan of action 
 * Started brainstorming ideas
