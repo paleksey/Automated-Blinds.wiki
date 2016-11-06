@@ -4,6 +4,7 @@
 - Started brainstorming a list of possible projects
 - Picked one idea for the project with my group
 - Started rough draft of project proposal document with my group
+- Set up weekly progress reports on github
 
 ## Next Week
 
