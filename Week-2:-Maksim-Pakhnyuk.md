@@ -2,7 +2,7 @@
 * Chose partners to work with
 * Began brainstorming possible projects to complete
 * Determined the schedule and set mandatory time for weekly meetings
-* Voted as a group on the best project for us
+* Voted as a group on the best project for us (Automated Blinds/Shades)
 * Began rough outline of the project
 
 # Next Week
