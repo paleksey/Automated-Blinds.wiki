@@ -6,5 +6,4 @@ Current Week:
 Next Week:
 - Start researching micro-controller types
 - Decide on parts and features of the project
-- Start looking for prototyping parts
 
