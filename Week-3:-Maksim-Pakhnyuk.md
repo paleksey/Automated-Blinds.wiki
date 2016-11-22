@@ -1,4 +1,4 @@
-# Current Week
+# Last Week
 * Set up GitHub as our collaboration website for the Automated Blinds/Shades
 * Installed Eagle, Atmel Studio, and Altium CircuitMaker
 * Submitted project proposal to Andrew/Mark
