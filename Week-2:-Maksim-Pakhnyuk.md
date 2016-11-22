@@ -1,4 +1,4 @@
-# Current Week
+# Last Week
 * Chose partners to work with
 * Began brainstorming possible projects to complete
 * Determined the schedule and set mandatory time for weekly meetings
