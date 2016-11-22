@@ -2,7 +2,7 @@
 
 - met as a team to go over schematic and final board layout
 - met with Andrew to finalize schematic and board layout
-- drew sketches for remote control enclosure
+- drew sketches for control enclosure
 
 ## Next Week
 
