@@ -67,3 +67,23 @@
 * [[Aleskey Prozapas|Week 8: Aleskey Prozapas]]
 
 * [[Slava Z.|Week 8: Slava Z.]]
+
+### Week 9 (Nov. 20, 2016)
+
+* [[Roman Kuleshov|Week 9: Roman Kuleshov]]
+
+* [[Maksim Pakhnyuk|Week 9: Maksim Pakhnyuk]]
+
+* [[Aleskey Prozapas|Week 9: Aleskey Prozapas]]
+
+* [[Slava Z.|Week 9: Slava Z.]]
+
+### Week 10 (Nov. 27, 2016)
+
+* [[Roman Kuleshov|Week 10: Roman Kuleshov]]
+
+* [[Maksim Pakhnyuk|Week 10: Maksim Pakhnyuk]]
+
+* [[Aleskey Prozapas|Week 10: Aleskey Prozapas]]
+
+* [[Slava Z.|Week 10: Slava Z.]]
