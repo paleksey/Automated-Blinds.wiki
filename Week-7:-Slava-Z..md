@@ -3,7 +3,7 @@
 * Continued to select parts and layout board
 
 # Next Week (Goals)
-* Rout Board
+* Route Board
 * Review BOM / Gerber files
 * Submit files / Order PCB
 * Have rest of all parts on order: ICs/Crystals already ordered, some parts we already had. 
