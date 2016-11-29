@@ -5,5 +5,5 @@
 - Research button press interrupts.
 
 **Next week**
-- Solder parts on PCB
+- Receive parts and PCB.
 - Continue to research and code external button interrupts and document code.
