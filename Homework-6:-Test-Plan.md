@@ -1,1 +1,1 @@
-Link to report: [T13-HOMEWORK-6.pdf](https://github.com/paleksey/Automated-Blinds/blob/master/homeworks/T13-HOMEWORK-6.pdf)
+Link to report: [T13-HOMEWORK-6.pdf](https://github.com/paleksey/Automated-Blinds/blob/master/documents/T13-HOMEWORK-6.pdf)
