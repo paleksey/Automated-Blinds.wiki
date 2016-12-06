@@ -5,3 +5,6 @@
 * Ordered PCB from OSH Park 
 
 # Next Week
+* Review and finilize the Bill of Material spreadsheet 
+* Order parts to build PCB board
+* Create Use-Case for Programming Button
