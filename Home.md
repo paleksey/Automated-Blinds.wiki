@@ -6,6 +6,6 @@ We are a group of four electrical engineers designing automated blinds as a proj
 
 ## Quick Links
 
-[[Homework Assignments]]
-
 [[Weekly Progress Reports]]
+
+[[Homework Assignments]]
