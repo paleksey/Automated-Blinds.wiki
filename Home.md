@@ -6,9 +6,9 @@ We are a group of four electrical engineers designing automated blinds as a proj
 
 ## Homework Assignments
 
-[Homework 2: ](https://github.com/paleksey/Automated-Blinds/blob/master/documents/T13-HOMEWORK-2.pdf)
-[Homework 3: ](https://github.com/paleksey/Automated-Blinds/blob/master/documents/T13-HOMEWORK-3.pdf)
-[Homework 4: ](https://github.com/paleksey/Automated-Blinds/blob/master/documents/T13-HOMEWORK-4.pdf)
-[Homework 5: ](https://github.com/paleksey/Automated-Blinds/blob/master/documents/T13-HOMEWORK-5.pdf)
-[Homework 6: Test Plan](https://github.com/paleksey/Automated-Blinds/blob/master/documents/T13-HOMEWORK-6.pdf)
+- [Homework 2: ](https://github.com/paleksey/Automated-Blinds/blob/master/documents/T13-HOMEWORK-2.pdf)
+- [Homework 3: ](https://github.com/paleksey/Automated-Blinds/blob/master/documents/T13-HOMEWORK-3.pdf)
+- [Homework 4: ](https://github.com/paleksey/Automated-Blinds/blob/master/documents/T13-HOMEWORK-4.pdf)
+- [Homework 5: ](https://github.com/paleksey/Automated-Blinds/blob/master/documents/T13-HOMEWORK-5.pdf)
+- [Homework 6: Test Plan](https://github.com/paleksey/Automated-Blinds/blob/master/documents/T13-HOMEWORK-6.pdf)
 
