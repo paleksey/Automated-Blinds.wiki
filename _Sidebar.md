@@ -9,3 +9,5 @@
 [[Weekly Progress Reports]]
 
 [[Homework Assignments]]
+
+[[Design Decisions]]
