@@ -1,0 +1,5 @@
+- [Homework 2: Project Proposal](https://github.com/paleksey/Automated-Blinds/blob/master/documents/T13-HOMEWORK-2.pdf)
+- [Homework 3: Requirements](https://github.com/paleksey/Automated-Blinds/blob/master/documents/T13-HOMEWORK-3.pdf)
+- [Homework 4: Project Schedule](https://github.com/paleksey/Automated-Blinds/blob/master/documents/T13-HOMEWORK-4.pdf)
+- [Homework 5: System Design/Modeling](https://github.com/paleksey/Automated-Blinds/blob/master/documents/T13-HOMEWORK-5.pdf)
+- [Homework 6: Test Plan](https://github.com/paleksey/Automated-Blinds/blob/master/documents/T13-HOMEWORK-6.pdf)
