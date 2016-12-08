@@ -1,0 +1,1 @@
+[Link to document](https://github.com/paleksey/Automated-Blinds/blob/master/documents/DesignDecisions.pdf)
