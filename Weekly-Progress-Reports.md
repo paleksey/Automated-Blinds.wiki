@@ -1,6 +1,6 @@
 ### Week 2 (Oct. 2, 2016)
 
-* [[Roman Kuleshov|Week 2: Roman Kuleshov]]
+* [[Roman K.|Week 2: Roman K.]]
 
 * [[Maksim Pakhnyuk|Week 2: Maksim Pakhnyuk]]
 
@@ -10,7 +10,7 @@
 
 ### Week 3 (Oct. 9, 2016)
 
-* [[Roman Kuleshov|Week 3: Roman Kuleshov]]
+* [[Roman K.|Week 3: Roman K.]]
 
 * [[Maksim Pakhnyuk|Week 3: Maksim Pakhnyuk]]
 
@@ -20,7 +20,7 @@
 
 ### Week 4 (Oct. 16, 2016)
 
-* [[Roman Kuleshov|Week 4: Roman Kuleshov]]
+* [[Roman K.|Week 4: Roman K.]]
 
 * [[Maksim Pakhnyuk|Week 4: Maksim Pakhnyuk]]
 
@@ -30,7 +30,7 @@
 
 ### Week 5 (Oct. 23, 2016)
 
-* [[Roman Kuleshov|Week 5: Roman Kuleshov]]
+* [[Roman K.|Week 5: Roman K.]]
 
 * [[Maksim Pakhnyuk|Week 5: Maksim Pakhnyuk]]
 
@@ -40,7 +40,7 @@
 
 ### Week 6 (Oct. 30, 2016)
 
-* [[Roman Kuleshov|Week 6: Roman Kuleshov]]
+* [[Roman K.|Week 6: Roman K.]]
 
 * [[Maksim Pakhnyuk|Week 6: Maksim Pakhnyuk]]
 
@@ -50,7 +50,7 @@
 
 ### Week 7 (Nov. 6, 2016)
 
-* [[Roman Kuleshov|Week 7: Roman Kuleshov]]
+* [[Roman K.|Week 7: Roman K.]]
 
 * [[Maksim Pakhnyuk|Week 7: Maksim Pakhnyuk]]
 
@@ -60,7 +60,7 @@
 
 ### Week 8 (Nov. 13, 2016)
 
-* [[Roman Kuleshov|Week 8: Roman Kuleshov]]
+* [[Roman K.|Week 8: Roman K.]]
 
 * [[Maksim Pakhnyuk|Week 8: Maksim Pakhnyuk]]
 
@@ -70,7 +70,7 @@
 
 ### Week 9 (Nov. 20, 2016)
 
-* [[Roman Kuleshov|Week 9: Roman Kuleshov]]
+* [[Roman K.|Week 9: Roman K.]]
 
 * [[Maksim Pakhnyuk|Week 9: Maksim Pakhnyuk]]
 
@@ -80,7 +80,7 @@
 
 ### Week 10 (Nov. 27, 2016)
 
-* [[Roman Kuleshov|Week 10: Roman Kuleshov]]
+* [[Roman K.|Week 10: Roman K.]]
 
 * [[Maksim Pakhnyuk|Week 10: Maksim Pakhnyuk]]
 
